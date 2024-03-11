@@ -1,1 +1,1 @@
-Here is a link to our Gantt chart: https://docs.google.com/spreadsheets/d/1hdsgTQSyc0fXdF5rZab2PoAYXpnuVYrq6ktaAR_a_4o/edit?usp=sharing
+Here is a link to our Gantt chart: https://docs.google.com/spreadsheets/d/1hdsgTQSyc0fXdF5rZab2PoAYXpnuVYrq6ktaAR_a_4o/edit?usp=sharing [Link](https://https//docs.google.com/spreadsheets/d/1hdsgTQSyc0fXdF5rZab2PoAYXpnuVYrq6ktaAR_a_4o/edit?usp=sharing)
