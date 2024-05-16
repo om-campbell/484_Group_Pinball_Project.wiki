@@ -117,7 +117,7 @@ The flippers were made up of a button, 12V solenoid and a 3D flipper. The soleno
 ## Flipper Demo Video
 <div align="center">
   <a href="https://youtube.com/shorts/DPpAwfs7jjY?feature=share">
-    <img src="https://img.youtube.com/vi/v7n4OeOehnQ/0.jpg" alt="Plunger Demo Video" width="400">
+    <img src="https://private-user-images.githubusercontent.com/94477032/331374670-c824c67c-2401-4a2d-8be2-2af26f023583.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTU4OTE3MTIsIm5iZiI6MTcxNTg5MTQxMiwicGF0aCI6Ii85NDQ3NzAzMi8zMzEzNzQ2NzAtYzgyNGM2N2MtMjQwMS00YTJkLThiZTItMmFmMjZmMDIzNTgzLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNTE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDUxNlQyMDMwMTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMjY0OTAyNDgyMjI2ZGUzOGMzYjNkYzgyYTVkYTI2ZDlkMzg1ZjU0OWRiNzA3YjgyYjUyMWVjM2E3OWUwMzBkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.8_yXVdhXTI3dJMLeKBBlKCievaelrHiB8_-FWpmgsNk" alt="Plunger Demo Video" width="400">
   </a>
 </div>
 
