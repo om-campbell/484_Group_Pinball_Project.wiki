@@ -112,5 +112,12 @@ Once the final design of the circuit was complete, I took out the push button th
 </div>
 
 ## Flippers
+The flippers were made up of a button, 12V solenoid and a 3D flipper. The solenoid is taped down to the board and screwed into to the flipper.   
 
+## Flipper Demo Video
+<div align="center">
+  <a href="https://youtube.com/shorts/DPpAwfs7jjY?feature=share">
+    <img src="https://img.youtube.com/vi/v7n4OeOehnQ/0.jpg" alt="Plunger Demo Video" width="400">
+  </a>
+</div>
 
