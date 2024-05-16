@@ -31,7 +31,7 @@ The sensors were wired as shown in the wiring diagram above.
 #### Playing Field
 ![image](https://github.com/IanPascoe/Pinball-Obstacles/assets/95391563/951f8da3-765e-4950-9736-5b2fcc9af604)
 ### Demo Video
-(Demo Link)[https://youtube.com/shorts/967ty7Ltx_s?feature=share]
+https://youtube.com/shorts/967ty7Ltx_s?feature=share
 ## Display
 The display is positioned at the head of the pinball machine and provides information to the player via an LCD. The display is controlled by an arduino which receives information from the various sensors to determine the state of the game including; how many balls are in the field, when a point has been scored, if there is an active multiplier, etc. From the display the player will be able to see what multiplier if any is active, the score, and graphics may possibly be added later on to match our theme. 
 
