@@ -112,12 +112,16 @@ Once the final design of the circuit was complete, I took out the push button th
 </div>
 
 ## Flippers
-The flippers were made up of a button, 12V solenoid and a 3D flipper. The solenoid is taped down to the board and screwed into to the flipper.   
+The flippers were made up of a button, 12V solenoid and a 3D flipper. The solenoid is taped down to the board and screwed into to the flipper> This worked by have the button complete the circuit which then activated the solenoid. The solenoid would then pull the flipper down allowing it to turn on it's pivot point.     
+    <img src="https://private-user-images.githubusercontent.com/94477032/331374670-c824c67c-2401-4a2d-8be2-2af26f023583.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTU4OTE3MTIsIm5iZiI6MTcxNTg5MTQxMiwicGF0aCI6Ii85NDQ3NzAzMi8zMzEzNzQ2NzAtYzgyNGM2N2MtMjQwMS00YTJkLThiZTItMmFmMjZmMDIzNTgzLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNTE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDUxNlQyMDMwMTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMjY0OTAyNDgyMjI2ZGUzOGMzYjNkYzgyYTVkYTI2ZDlkMzg1ZjU0OWRiNzA3YjgyYjUyMWVjM2E3OWUwMzBkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.8_yXVdhXTI3dJMLeKBBlKCievaelrHiB8_-FWpmgsNk" alt="Parts Picture" width="400">
+
+<img src="https://private-user-images.githubusercontent.com/94477032/331377753-99cd3acf-b423-4c6c-8008-2bd937f04d20.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTU4OTIzNTcsIm5iZiI6MTcxNTg5MjA1NywicGF0aCI6Ii85NDQ3NzAzMi8zMzEzNzc3NTMtOTljZDNhY2YtYjQyMy00YzZjLTgwMDgtMmJkOTM3ZjA0ZDIwLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNTE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDUxNlQyMDQwNTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mNzJjYjk5ODNmZTUxZDE0ZGQ5OTdiNmE3NWVjYWVlMjlmM2Q0OTVhNzRiNDAyM2FlMzI5Njk1MWI5YTExZjFmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.lvFSXxhKz8rsTDuTFuQHLIfgeEyYFaT91JVVpBzpF1M" alt="flipper connection Picture" width="400">
+
+Originally the flippers shared the circuit as the plunger. With this design we had power issues with getting the plunger to pull on the flipper. We first tried lighter 3D printed versions but that didn't work. We then changed to circuit to the one pictured below and had better results. 
+
+![pinballc](https://github.com/om-campbell/484_Group_Pinball_Project/assets/94477032/107720ed-ad84-4223-b026-0078c7fc659f)
+
 
 ## Flipper Demo Video
-<div align="center">
-  <a href="https://youtube.com/shorts/DPpAwfs7jjY?feature=share">
-    <img src="https://private-user-images.githubusercontent.com/94477032/331374670-c824c67c-2401-4a2d-8be2-2af26f023583.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTU4OTE3MTIsIm5iZiI6MTcxNTg5MTQxMiwicGF0aCI6Ii85NDQ3NzAzMi8zMzEzNzQ2NzAtYzgyNGM2N2MtMjQwMS00YTJkLThiZTItMmFmMjZmMDIzNTgzLmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNTE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDUxNlQyMDMwMTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMjY0OTAyNDgyMjI2ZGUzOGMzYjNkYzgyYTVkYTI2ZDlkMzg1ZjU0OWRiNzA3YjgyYjUyMWVjM2E3OWUwMzBkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.8_yXVdhXTI3dJMLeKBBlKCievaelrHiB8_-FWpmgsNk" alt="Plunger Demo Video" width="400">
-  </a>
-</div>
 
+https://youtube.com/shorts/DPpAwfs7jjY?feature=share
